@@ -54,7 +54,7 @@ I am a **Junior Frontend Developer** passionate about building modern web applic
       <h3 align="center">🏋️‍♂️ Gymetix</h3>
       <p align="center"><b>Fitness & Gym Management Platform</b></p>
       <div align="center">
-        <img src="https://raw.githubusercontent.com/Asraful-Alam-Sifat/your-repo-name/main/demo.gif" alt="Gymetix Demo GIF" width="100%" />
+        <img src="https://github.com/user-attachments/assets/e37ddae0-8b01-4685-b2a3-b84b69af6487" alt="Gymetix Demo GIF" width="100%" />
       </div>
       <br/>
       <p>A full-stack fitness management web app for members, trainers, and admins to book sessions, manage classes, and interact in community forums.</p>
